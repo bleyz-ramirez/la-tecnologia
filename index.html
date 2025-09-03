@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta  name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Mi primera pagina web creada por mi.</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+   <style>
+    body {
+      margin: 0;
+     font-family: Arial, sans-serif;
+     text-align: center; 
+     padding: 60px 180px;
+     display: flex;
+     flex-direction:column;
+      min-width: 100vh; } 
+     body {
+     background: url("https://i.pinimg.com/originals/bb/21/31/bb2131506091b34bccf419a73b0286df.gif") no-repeat  center center fixed;
+     background-size: cover; 
+   }
+
+  .esquina-izq {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 900px;
+      width: 150px;
+    }
+  body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  footer {
+    margin: absolute;
+    position: bottom  0%;
+  }
+ body {
+  padding-right: 180px;
+  padding-left:  180px;
+ }
+ .medio {
+  display:block;
+  position:relative;
+  margin: 20px auto;
+  width: 500px;
+  height:300px;
+  background:white;
+  border-radius: 30%;
+  z-index: 1;
+
+ }
+ .esquina-der {
+      position: absolute;
+      top: 0;
+      right: 0;
+      height: 900px;
+      width: 150px;
+    }
+
+  .contenido {
+      text-align: center;
+      padding-top:180px;
+    }
+    h1 {
+        color: white;
+        font-size: 40px;
+        font-family:Times New Roman;
+     }
+    h2 {
+      color: white;
+      text-align: left;
+      font-size:30px;
+      font-family: Times New Roman;
+      
+    }
+    p {
+       font-size: 18px;
+        color: white;
+        text-align: left;
+        font-size: georgia;
+     }
+
+   #footer{
+    color:white;
+    font-size: 18px;
+    text-align: center;
+   }
+    
+      
+    
+    footer {
+      color: white;
+      background: transparent;
+      padding: 17px;
+      margin-top: 50px;
+      font-size: 19px;
+    }
+    
+
+    form {
+      margin-top: 20px;
+    }
+    input[type="text"] {
+      padding:10px;
+      border: 1px solid blue;
+      border-radius: 1px;
+    }
+    button {
+      padding: 9px   17px;
+      margin-left: 1px;
+      color: WHITE;
+      border: 1px solid black; 
+      border-radius: 1px;
+      background: black;
+      cursor: pointer;
+    }
+    button:hover {
+      background: red;
+      color: aqua;
+    }
+    .aplicaciones {
+    text-align: center;
+    margin: 40px auto;
+    max-width: 900px;
+    }
+
+   .aplicaciones h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: left;
+    color: white;
+   }
+
+   .lista-aplicaciones {
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    }
+
+    .lista-aplicaciones ul {
+    list-style: none;
+    padding: 0;
+     color: white}
+  a{
+    color:white;
+    text-decoration: none;
+  }
+  a:hover{
+    color:blue;
+    text-decoration: underline;
+  }
+  .redes{
+    text-align:center;
+    margin:20px 0;
+  }
+  .redes a{
+    margin:0 10px;
+    text-decoration: none;
+  }
+  .redes i{
+    font-size: 20px;
+    color: negro;
+    transition: 0,3s;
+  }
+  .redes i:hover{
+    color: red;
+  }
+  li i{
+    color: green;
+    margin-right: 8px;
+  }
+    
+
+    .lista-aplicaciones li {
+       font-size: 20px; 
+       margin: 15px 0; 
+       text-align: left;
+       } 
+    .lista-aplicaciones li span {
+       color: green; 
+       font-weight: bold; 
+       margin-right: 8px; 
+        }
+    @media (max-width: 600px){
+        body{padding: 20px;}
+        .esquina-izq{
+          display:none;
+        }
+        .esquina-der{
+          display:none;
+        }
+        h1{font-size: 22px;}
+        p{font-size:18px;}
+      .lista-aplicaciones{display:block;}
+      .lista-aplicaciones ul{margin-bottom: 20px;}
+      img.medio {max-width: 100%;  height:auto;}
+      input[type="text"]{width: 100%; margin-bottom:10px;}
+      button {width: 100%; margin-left:0;} 
+    }
+
+   </style>
+    </head>
+    <body>
+    <div>
+      <h1>La tecnologia hoy en dia esta en todos lados</h1>
+      <form action="https://www.google.com/search" method="GET" >
+      <input type="text"  name="q"  placeholder="Buscar en google....">
+      <button type="submit">Buscar</button> 
+     <p> Historia de la tecnologia: </p>
+     <img src="https://static.vecteezy.com/system/resources/previews/002/135/717/non_2x/abstract-human-evolution-digital-transformation-innovative-of-technology-life-blue-background-vector.jpg"
+         class="medio"          alt="medio abajo"/>
+          <section class="aplicaciones">
+  <h2>Aplicaciones de la tecnología en la vida diaria</h2>
+
+  <div class="lista-aplicaciones">
+    <ul>
+      <li><i class="fa-solid fa-book"></i> <strong><a href="https://es.wikipedia.org/wiki/Educación" target="_blanck">Educación</a></strong> <br> Clases virtuales</li>
+      <li><i class="fa-solid fa-stethoscope"></i> <strong><a href="https://es.wikipedia.org/wiki/Medicina" target="_blanck">Medicina</a></strong> <br> Máquinas, telemedicina</li>
+      <li><i class="fa-solid fa-mobile-screen"></i> <strong><a href="https://es.wikipedia.org/wiki/Comunicación_(desambiguación)" target="_blanck">Comunicación</a></strong> <br> Redes sociales, videollamadas</li>
+    </ul>
+
+    <ul>
+      <li><i class="fa-solid fa-laptop"></i> <strong><a href="https://www.mspbs.gov.py/portal/11845/uso-excesivo-de-la-tecnologia-y-sus-consecuencias.html"  target="_BLACK">Desventajas</a></strong> <br> Dependencia</li>
+      <li><i class="fa-solid fa-robot"></i> <strong><a href="https://es.wikipedia.org/wiki/Robot_doméstico" target="_black">Robots en el hogar</a></strong></li>
+      <li><i class="fa-solid fa-rocket"></i> <strong><a href="https://es.wikipedia.org/wiki/Colonización_del_espacio" target="_black">Colonización espacial</a></strong></li>
+    </ul>
+  </div>
+</section>
+     <h2>La tecnología está en todas partes porque abarca todas las herramientas y creaciones humanas que simplifican la vida, resuelven problemas y modifican el entorno. Está presente en nuestro trabajo, en la comunicación, la educación, la medicina e incluso en los objetos más básicos, como herramientas, y los más complejos, como sistemas informáticos y smartphones, que usamos a diario. </h2>
+    </div>
+   
+
+<img src="data:image/jpeg;base64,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"  
+   class="esquina-der"      alt="esquina derecha" />
+
+<img src="https://thumbs.dreamstime.com/b/una-tecnolog%C3%ADa-de-red-vertical-global-y-el-reino-digital-que-rodea-planeta-tierra-con-espacio-vac%C3%ADo-para-texto-en-oscuridad-un-366814172.jpg"
+   class="esquina-izq"      alt="esquina izquierda" />
+
+
+ <footer>
+  <p  id="footer">2025 Mi primera pagina web. Todos los derechos reservados.</p>
+  <div class="redes">
+    <a href="https://www.tiktok.com/es" target="_blank">
+      <i class="fa-brands  fa-tiktok"></i> 
+    </a>
+    <a href="https://www.instagram.com/thejo_ker2468" target="_blank">
+      <i class="fa-bands fa-instagram"></i>
+    </a>
+    </div>
+  </footer>
+
+ </body>
+</html>
